@@ -1,0 +1,16 @@
+products = [
+    ("Laptop", 5),
+    ("Mobile", 0),
+    ("Tablet", 3),
+    ("Headphones", 0),
+    ("Keyboard", 10)
+]
+
+print("Available Products:")
+
+for product, stock in products:
+
+    if stock == 0:
+        continue
+
+    print(product)

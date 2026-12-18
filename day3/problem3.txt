@@ -1,0 +1,14 @@
+products = ["Laptop", "Mobile", "Tablet", "Headphones", "Keyboard"]
+
+search_product = input("Enter product name: ")
+
+found = False
+
+for product in products:
+    if product == search_product:
+        print("Product Found!")
+        found = True
+        break
+
+if found == False:
+    print("Product Not Available")
