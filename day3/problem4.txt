@@ -1,9 +1,0 @@
-restaurants = ["Hotel A", "Hotel B", "Hotel C", "STOP", "Hotel D"]
-
-for restaurant in restaurants:
-
-    if restaurant == "STOP":
-        print("Search stopped.")
-        break
-
-    print(restaurant, "- Available")
